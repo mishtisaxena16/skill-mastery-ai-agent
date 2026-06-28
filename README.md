@@ -26,6 +26,10 @@ An AI-powered agent built with n8n that generates a **personalized skill mastery
 | Which skill do you want to master? | Textarea |
 | Where are you and how serious are you? | Dropdown |
 
+## 🔗 Try it Live
+
+👉 [Click here to get your Skill Mastery Blueprint](https://mishtisaxena.app.n8n.cloud/form/d5be4634-d08b-46b4-90bd-e82fdd35a55c)
+
 ## 👩‍💻 Author
 
 Made by **Mishti Saxena**
